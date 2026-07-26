@@ -11,6 +11,15 @@ I am passionate about transforming data into meaningful insights and solving rea
 - Python
 - Statistics
 - Artificial Intelligence (AI)
+- ## 🛠️ Tools
+
+- Git
+- GitHub
+- MySQL
+- Microsoft Excel
+- Power BI
+- Python
+- VS Code
 
 ### 🌱 Currently Learning
 - Advanced SQL
