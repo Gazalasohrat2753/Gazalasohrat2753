@@ -1,16 +1,34 @@
-## Hi there 👋
+# Hi 👋, I'm Gazala Sohrat
 
-<!--
-**Gazalasohrat2753/Gazalasohrat2753** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🚀 Aspiring Data Analyst
 
-Here are some ideas to get you started:
+I am passionate about transforming data into meaningful insights and solving real-world business problems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 💻 Skills
+- SQL
+- Microsoft Excel
+- Power BI
+- Python
+- Statistics
+- Artificial Intelligence (AI)
+
+### 🌱 Currently Learning
+- Advanced SQL
+- Python for Data Analysis
+- Power BI Dashboards
+- Machine Learning
+
+### 📂 Projects
+- SQL Projects
+- Excel Dashboards
+- Power BI Dashboards
+- Python Data Analysis
+
+### 🎯 Career Goal
+To become a Data Analyst and contribute to data-driven decision-making at leading technology companies.
+
+### 📫 Connect with Me
+- LinkedIn: linkedin.com/in/gazalasohrat
+- Email: gazalasohrat786@gmail.com
+
+⭐ Thank you for visiting my GitHub profile !
