@@ -1,4 +1,4 @@
-# Hi 👋, I'm Gazala Sohrat
+# Hi 👋, I'm Gazala Sohrat hena
 
 ## 🚀 Aspiring Data Analyst
 
