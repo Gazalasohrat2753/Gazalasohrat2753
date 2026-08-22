@@ -37,7 +37,7 @@ I am passionate about transforming data into meaningful insights and solving rea
 To become a Data Analyst and contribute to data-driven decision-making at leading technology companies.
 
 ### 📫 Connect with Me
-- LinkedIn: linkedin.com/in/gazalasohrat
+- LinkedIn: [linkedin.com/in/gazalasohrat](https://www.linkedin.com/in/gazalasohrat)
 - Email: gazalasohrat786@gmail.com
 
 ⭐ Thank you for visiting my GitHub profile !
